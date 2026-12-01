@@ -44,7 +44,7 @@ There's also my **homelab**, which runs on Proxmox and regularly gives me someth
 
 <table>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
 
 ### 🔐 Distributed KMS
