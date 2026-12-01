@@ -46,18 +46,6 @@ There's also my **homelab**, which runs on Proxmox and regularly gives me someth
 <tr>
 <td colspan="2" valign="top">
 
-### 💸 Arc Payables
-
-`agents` `Arc` `USDC` `Solidity` `Python`
-
-An accounts-payable agent I built for the Tameion Agents Hackathon. It can recommend payments, but it can't approve its own spending. A budget contract on-chain makes that decision instead. I'd rather not let an agent talk its way around a spending limit.
-
-<br>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 
 ### 🔐 Distributed KMS
 
